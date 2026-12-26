@@ -5,7 +5,7 @@
 [![make.fun reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/Shanumameyra/hourly-solana-trend-bot/reward.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
 
 A deterministic TypeScript trading bot for the make.fun
-[Hourly Solana Trading Bot Challenge (Dec 23)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e),
+[Hourly Solana Trading Bot Challenge (Dec 23)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e),
 speaking the `agent-fun/bars-replay/v1` line protocol on stdin/stdout.
 The whole entry is `main.ts` — no dependencies, no network, no clock,
 no randomness, no environment reads, so two runs on the same bars
